@@ -1,0 +1,7 @@
+{
+    "relay1": ["RELAY1_IP", 9000],
+    "relay2": ["RELAY2_IP", 9000],
+    "relay3": ["RELAY3_IP", 9000],
+    "text": ["DESTINATION_IP", 9100],
+    "http_get": ["DESTINATION_IP", 8080]
+}

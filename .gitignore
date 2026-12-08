@@ -1,0 +1,13 @@
+# Python environments and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local credentials and macOS metadata
+/.onion-routing/
+/keys/
+.DS_Store
+
+# Generated benchmarks and demo captures
+/results/
+/demo/
